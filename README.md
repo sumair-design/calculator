@@ -1,1 +1,1 @@
-"# calculator" 
+A simple calculator project that performs basic arithmetic operations such as addition, subtraction, multiplication, and division. It provides a clean and easy-to-use interface for quick calculations and can be used as a beginner-friendly application to understand core programming logic.
